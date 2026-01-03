@@ -1,0 +1,2 @@
+# lcd_16x2_qnx_resource_manager
+lcd_16x2_qnx_resource_manager
